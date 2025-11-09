@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="HandheldFriendly" content="True">
+    <meta name="description" content="">
+    <meta name="author" content="Parfenov Alexey">
+    <title>Агрегатор новостей</title>
+
+<!--    <link href="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js">-->
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
+</head>
+
+<body>
+<div id="vue-app">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <h2>Агрегатор новостей</h2>
+            </div>
+            <div class="col-2">
+                <button type="button" class="btn btn-secondary" id="clearFilterButton">Сбросить фильтр</button>
+            </div>
+            <div class="col-2">
+                <div class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" id="categoryFilterButton"
+                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Категория не выбрана
+                    </button>
+                    <div class="dropdown-menu" aria-labelledby="categoryFilterButton" id="categoryDropdown">
+<!--                    <div class="dropdown-menu" aria-labelledby="categoryFilterButton" id="categoryDropdown" selected_cat_code=null>-->
+<!--                        <a class="dropdown-item" href="#" cat_code=null>Категория не выбрана</a>-->
+                        <div v-for="category in categories">
+                            <a class="dropdown-item" href="#" v-bind:cat_code=category.code>{{ category.title }}</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-1">
+                <h3>И</h3>
+            </div>
+            <div class="col-2">
+                <input type="date" id="postDate">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <table class="table table-striped">
+                    <thead class="thead-default">
+                    <tr>
+                        <th class="text-left">Источник</th>
+                        <th class="text-left">Категория</th>
+                        <th class="text-left"></th>
+                        <th class="text-left">Время публикации</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        <tr v-for="post in posts">
+                            <td>{{ post.source_title }}</td>
+                            <td>{{ post.category_title }}</td>
+                            <td><a v-bind:href=post.link target="_blank">{{ post.post_title}}</a></td>
+                            <td>{{ post.publicated_at }}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap core JavaScript-->
+<script src="../js/vendor/jquery/jquery.min.js"></script>
+<script src="../js/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<!--<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>-->
+<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+
+<!-- Свои скрипты -->
+<script src="../js/agg.js"></script>
+
+
+</body>
+</html>

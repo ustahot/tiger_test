@@ -1,0 +1,967 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:rambler="http://news.rambler.ru" xmlns:mailru="http://news.mail.ru/" version="2.0">
+    <channel>
+        <title>РИА Новости</title>
+        <link>https://ria.ru</link>
+        <language>ru</language>
+        <copyright>RIA Novosti</copyright>
+        <item>
+            <title>ВСУ атаковали семь районов Белгородской области за сутки</title>
+            <link>https://ria.ru/20251103/belgorod-2052611998.html</link>
+            <guid>https://ria.ru/20251103/belgorod-2052611998.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 12:09:38 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Россиян предупредили о схемах мошенников на "черную пятницу"</title>
+            <link>https://ria.ru/20251103/moshenniki-2052611646.html</link>
+            <guid>https://ria.ru/20251103/moshenniki-2052611646.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 12:09:04 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/155743/87/1557438712_124:0:2000:1055_650x0_80_0_0_9c1041b0bff3402b8773ee97694e1c37.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Киев разворовал переданные Западом 500 миллиардов евро, заявил Медведев</title>
+            <link>https://ria.ru/20251103/ukraina-2052611328.html</link>
+            <guid>https://ria.ru/20251103/ukraina-2052611328.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 12:04:37 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e7/03/19/1860572357_0:0:2680:1508_650x0_80_0_0_081a5a4ff9462033b12b3e75f077a865.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>США начали создавать клуб стран для "справедливой" торговли минералами</title>
+            <link>https://ria.ru/20251103/ssha-2052611138.html</link>
+            <guid>https://ria.ru/20251103/ssha-2052611138.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 12:04:24 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/148085/88/1480858895_0:81:3191:1876_650x0_80_0_0_bfd57cd8b8655bd189d4ce8b0740d1c6.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>В Херсоне прогремели взрывы</title>
+            <link>https://ria.ru/20251103/kherson-2052610708.html</link>
+            <guid>https://ria.ru/20251103/kherson-2052610708.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 12:00:32 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Медведчук заявил о насильственной политике Киева против православной церкви</title>
+            <link>https://ria.ru/20251103/medvedchuk-2052610393.html</link>
+            <guid>https://ria.ru/20251103/medvedchuk-2052610393.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:58:48 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e6/04/10/1783909235_0:247:1716:1212_650x0_80_0_0_1c7f50d4f3ae38975e821eae70ae0210.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Румыния обсуждает вопрос о размещении дополнительных войск НАТО</title>
+            <link>https://ria.ru/20251103/rumynija-2052609813.html</link>
+            <guid>https://ria.ru/20251103/rumynija-2052609813.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:54:15 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Мишустин пригласил премьера КНР Ли Цяна посетить Москву</title>
+            <link>https://ria.ru/20251103/mishustin-2052609673.html</link>
+            <guid>https://ria.ru/20251103/mishustin-2052609673.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:51:40 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052604940_0:0:2980:1677_650x0_80_0_0_bdaa2b56fb6cf64fc4ee42b94dfd9226.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Российско-китайское сотрудничество укрепляется, заявил Мишустин</title>
+            <link>https://ria.ru/20251103/kitay-2052609512.html</link>
+            <guid>https://ria.ru/20251103/kitay-2052609512.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:51:22 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052604268_0:170:3336:2047_650x0_80_0_0_1e8e96a410b19519443f17e7e90d0c0c.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Медведев предупредил, чем грозит Киеву поддержка Запада</title>
+            <link>https://ria.ru/20251103/ukraina-2052609273.html</link>
+            <guid>https://ria.ru/20251103/ukraina-2052609273.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:48:44 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/07/11/2029790323_0:0:3071:1728_650x0_80_0_0_61b6aa50ada2cf2c5a2f49896a0edfc8.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>В Белграде задержали активиста по подозрению в призывах к свержению порядка</title>
+            <link>https://ria.ru/20251103/belgrad-2052608958.html</link>
+            <guid>https://ria.ru/20251103/belgrad-2052608958.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:47:43 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Россия работает над ответной отменой виз для туристов из Китая</title>
+            <link>https://ria.ru/20251103/rossija-2052608801.html</link>
+            <guid>https://ria.ru/20251103/rossija-2052608801.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:44:26 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Мишустин надеется на рост туристических обменов между Россией и Китаем</title>
+            <link>https://ria.ru/20251103/mishustin-2052608612.html</link>
+            <guid>https://ria.ru/20251103/mishustin-2052608612.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:41:05 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/08/15/2036694439_0:88:2048:1240_650x0_80_0_0_e04053ca9c18d6c86b591c833c200771.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Из России в Узбекистан вернули 35 детей, оставшихся без присмотра родителей</title>
+            <link>https://ria.ru/20251103/uzbekistan-2052608278.html</link>
+            <guid>https://ria.ru/20251103/uzbekistan-2052608278.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:38:02 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Россия готова увеличить поставки продуктов в Китай, заявил Мишустин</title>
+            <link>https://ria.ru/20251103/kitay-2052608137.html</link>
+            <guid>https://ria.ru/20251103/kitay-2052608137.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:37:10 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052604036_0:182:2937:1834_650x0_80_0_0_a6b52d06835087129fc30b71e1242098.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>"Такие пакеты мне нравятся". Akmal' принял подарок с триколором в Донецке</title>
+            <link>https://ria.ru/20251103/akmal-2052607530.html</link>
+            <guid>https://ria.ru/20251103/akmal-2052607530.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:33:29 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Король Испании впервые за 18 лет посетит Китай с государственным визитом</title>
+            <link>https://ria.ru/20251103/ispaniya-2052607336.html</link>
+            <guid>https://ria.ru/20251103/ispaniya-2052607336.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:32:13 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/rsport/113865/77/1138657789_0:216:2591:1673_650x0_80_0_0_f702bce9aa54d974be3ad180b27e50f5.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Во Владивостоке потушили пожар в автомагазине</title>
+            <link>https://ria.ru/20251103/vladivostok-2052607088.html</link>
+            <guid>https://ria.ru/20251103/vladivostok-2052607088.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:30:05 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В Киеве и девяти областях Украины объявили воздушную тревогу</title>
+            <link>https://ria.ru/20251103/ukraina-2052606779.html</link>
+            <guid>https://ria.ru/20251103/ukraina-2052606779.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:27:09 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В Житомирской области прогремели взрывы на заводе по ремонту техники НАТО</title>
+            <link>https://ria.ru/20251103/zhitomir-2052606635.html</link>
+            <guid>https://ria.ru/20251103/zhitomir-2052606635.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:26:08 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Ли Цян рассказал Мишустину о своем родном крае</title>
+            <link>https://ria.ru/20251103/kitay-2052606466.html</link>
+            <guid>https://ria.ru/20251103/kitay-2052606466.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:24:34 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052604940_0:0:2980:1677_650x0_80_0_0_bdaa2b56fb6cf64fc4ee42b94dfd9226.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>ХАМАС выразило готовность сложить тяжелое оружие</title>
+            <link>https://ria.ru/20251103/khamas-2052606261.html</link>
+            <guid>https://ria.ru/20251103/khamas-2052606261.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:20:54 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В Петербурге задержали подростка, нарисовавшего нацистский символ на здании</title>
+            <link>https://ria.ru/20251103/peterburg-2052606085.html</link>
+            <guid>https://ria.ru/20251103/peterburg-2052606085.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:18:24 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/150141/01/1501410141_0:95:1887:1156_650x0_80_0_0_96e11e45e85da3a4379f54d30ee853a7.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>В Афганистане девять провинций остались без света из-за землетрясения</title>
+            <link>https://ria.ru/20251103/afganistan-2052605469.html</link>
+            <guid>https://ria.ru/20251103/afganistan-2052605469.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:14:17 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>На Гаити объявили траур в память о жертвах урагана "Мелисса"</title>
+            <link>https://ria.ru/20251103/gaiti-2052605642.html</link>
+            <guid>https://ria.ru/20251103/gaiti-2052605642.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:14:17 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Торгпред США посетит Лондон для обсуждения пошлин, пишет Politico</title>
+            <link>https://ria.ru/20251103/poshliny-2052605258.html</link>
+            <guid>https://ria.ru/20251103/poshliny-2052605258.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:10:22 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/149604/72/1496047276_0:199:2935:1850_650x0_80_0_0_5eda2cc6d9ed30cde46e3fe3a6d4d914.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Китай готов укреплять взаимодействие с Россией, заявил Ли Цян</title>
+            <link>https://ria.ru/20251103/kitaj-2052604389.html</link>
+            <guid>https://ria.ru/20251103/kitaj-2052604389.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 11:05:41 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052604268_0:170:3336:2047_650x0_80_0_0_1e8e96a410b19519443f17e7e90d0c0c.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Вице-канцлер Германии призвал запретить импорт в ЕС российской стали</title>
+            <link>https://ria.ru/20251103/stal-2052603323.html</link>
+            <guid>https://ria.ru/20251103/stal-2052603323.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:59:34 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e6/05/1b/1791044868_0:239:3077:1970_650x0_80_0_0_8349a145feac475e20d6504a6a8e26a2.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Мишустин передал Ли Цяну наилучшие пожелания от Путина</title>
+            <link>https://ria.ru/20251103/mishustin-2052603137.html</link>
+            <guid>https://ria.ru/20251103/mishustin-2052603137.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:58:48 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052604036_0:182:2937:1834_650x0_80_0_0_a6b52d06835087129fc30b71e1242098.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Эксперт рассказал о росте активности ботов на сайтах доставки еды</title>
+            <link>https://ria.ru/20251103/boty-2052602828.html</link>
+            <guid>https://ria.ru/20251103/boty-2052602828.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:54:44 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e5/0a/1d/1756847003_0:281:3071:2008_650x0_80_0_0_da0c6c9f17ec00fc8f6f31d75704cb59.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>У берегов Камчатки произошло землетрясение магнитудой 6,2</title>
+            <link>https://ria.ru/20251103/zemletrjasenie-2052602367.html</link>
+            <guid>https://ria.ru/20251103/zemletrjasenie-2052602367.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:51:55 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e4/0c/0a/1588542484_0:160:3072:1888_650x0_80_0_0_ada53a9eaf7bbed838519d50e1349516.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Депутаты ЕП хотят оспорить соглашение с Меркосур в суде ЕС, пишут СМИ</title>
+            <link>https://ria.ru/20251103/sdelka-2052601933.html</link>
+            <guid>https://ria.ru/20251103/sdelka-2052601933.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:48:50 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В Бразилии при обрушении металлической конструкции погиб человек</title>
+            <link>https://ria.ru/20251103/brazilija-2052601728.html</link>
+            <guid>https://ria.ru/20251103/brazilija-2052601728.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:45:45 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e6/06/16/1797256434_0:0:3078:1731_650x0_80_0_0_90b99a150a7adeb6d29c6d6e5e0d5596.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>В Сургуте загорелась квартира в многоэтажном доме</title>
+            <link>https://ria.ru/20251103/surgut-2052601036.html</link>
+            <guid>https://ria.ru/20251103/surgut-2052601036.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:41:09 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Китай готов поддерживать авторитет Договора о запрещении ядерных испытаний</title>
+            <link>https://ria.ru/20251103/kitaj-2052600756.html</link>
+            <guid>https://ria.ru/20251103/kitaj-2052600756.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:38:38 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e6/0a/16/1825873855_0:296:3114:2048_650x0_80_0_0_b2b53ca9d31cb36693556eb747b8b6d5.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Отношения России и Китая находятся на самом высоком уровне, заявил Мишустин</title>
+            <link>https://ria.ru/20251103/kitay-2052600604.html</link>
+            <guid>https://ria.ru/20251103/kitay-2052600604.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:36:18 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052602642_0:0:3205:1803_650x0_80_0_0_5434141915915dd46dd81c94f4a5a27a.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Катар пригрозил Европе прекращением поставок СПГ</title>
+            <link>https://ria.ru/20251103/katar-2052600399.html</link>
+            <guid>https://ria.ru/20251103/katar-2052600399.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:34:47 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В Израиле опознали тела еще трех заложников, возвращенных ХАМАС</title>
+            <link>https://ria.ru/20251103/zalozhniki-2052599996.html</link>
+            <guid>https://ria.ru/20251103/zalozhniki-2052599996.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:30:44 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Во Владимирской области столкнулись восемь машин, есть пострадавшие</title>
+            <link>https://ria.ru/20251103/dtp-2052599538.html</link>
+            <guid>https://ria.ru/20251103/dtp-2052599538.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:24:40 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В США раскрыли, что задумала НАТО в конфликте на Украине</title>
+            <link>https://ria.ru/20251103/ukraina-2052598621.html</link>
+            <guid>https://ria.ru/20251103/ukraina-2052598621.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:20:50 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Бельгия может остаться без правительства из-за Украины, пишут СМИ</title>
+            <link>https://ria.ru/20251103/belgiya-2052598304.html</link>
+            <guid>https://ria.ru/20251103/belgiya-2052598304.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:17:05 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/147878/18/1478781807_0:125:3225:1939_650x0_80_0_0_2fda7a158b5297735c0243879a2550c5.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Мишустин провел беседу с премьером Госсовета КНР Ли Цяном</title>
+            <link>https://ria.ru/20251103/mishustin-2052597954.html</link>
+            <guid>https://ria.ru/20251103/mishustin-2052597954.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:15:53 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052602642_0:0:3205:1803_650x0_80_0_0_5434141915915dd46dd81c94f4a5a27a.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Турция объявит решение по отправке сил в Газу на этой неделе, пишут СМИ</title>
+            <link>https://ria.ru/20251103/turtsija-2052597788.html</link>
+            <guid>https://ria.ru/20251103/turtsija-2052597788.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:12:49 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/07/17/2030839397_0:36:3072:1764_650x0_80_0_0_347b2ec21ee10f09df37986b3142cd63.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>ВКС авиабомбами уничтожили пункт временной дислокации ВСУ в ДНР</title>
+            <link>https://ria.ru/20251103/spetsoperatsiya-2052597522.html</link>
+            <guid>https://ria.ru/20251103/spetsoperatsiya-2052597522.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:11:42 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e8/03/1a/1935890812_0:321:3072:2048_650x0_80_0_0_81c8f95ba6d40b324f8b040715dcdb00.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Фестиваль "RT.Док: Время наших героев" пройдет в Ливане</title>
+            <link>https://ria.ru/20251103/kino-2052429766.html</link>
+            <guid>https://ria.ru/20251103/kino-2052429766.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:10:00 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Во Внуково сообщили о задержке багажа рейса из Турции авиакомпании Pegasus</title>
+            <link>https://ria.ru/20251103/bagazh-2052597355.html</link>
+            <guid>https://ria.ru/20251103/bagazh-2052597355.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:09:39 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/147863/69/1478636931_0:89:3327:1960_650x0_80_0_0_7c89f419a339a019cf68393b6750fbdc.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>ВС России уничтожили автомобиль ВСУ на Краматорско-дружковском направлении</title>
+            <link>https://ria.ru/20251103/drony-2052596534.html</link>
+            <guid>https://ria.ru/20251103/drony-2052596534.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:03:53 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e8/0c/0c/1988737981_0:0:3073:1730_650x0_80_0_0_11013b0c6ca4edf38c75b095e4937acd.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>В Иркутской области столкнулись четыре грузовика, есть погибшие и раненые</title>
+            <link>https://ria.ru/20251103/dtp-2052596228.html</link>
+            <guid>https://ria.ru/20251103/dtp-2052596228.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 10:02:40 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure type="video/x-flv" url="https://nfw.ria.ru/flv/file.aspx?ID=49281605&type=flv" source_name="МЧС РФ"/>
+        </item>
+        <item>
+            <title>Украина может лишиться поддержки МВФ, пишет Politico</title>
+            <link>https://ria.ru/20251103/ukraina-2052595366.html</link>
+            <guid>https://ria.ru/20251103/ukraina-2052595366.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:57:00 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Эксперт рассказал о глубине тоннеля между Чукоткой и Аляской</title>
+            <link>https://ria.ru/20251103/glubina-2052594737.html</link>
+            <guid>https://ria.ru/20251103/glubina-2052594737.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:50:57 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e6/0b/0e/1831447527_0:263:3072:1991_650x0_80_0_0_0990c46926e3ecff023d79ea49058d42.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Во Владивостоке загорелся автомагазин</title>
+            <link>https://ria.ru/20251103/vladivostok-2052594581.html</link>
+            <guid>https://ria.ru/20251103/vladivostok-2052594581.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:49:21 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Ученые предупредили о росте солнечной активности</title>
+            <link>https://ria.ru/20251103/solntse-2052594089.html</link>
+            <guid>https://ria.ru/20251103/solntse-2052594089.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:46:08 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Эксперт рассказал, что будет, если США передадут Киеву ракеты Tomahawk</title>
+            <link>https://ria.ru/20251103/ukraina-2052593229.html</link>
+            <guid>https://ria.ru/20251103/ukraina-2052593229.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:42:32 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В Николаевской области повреждена энергетическая инфраструктура</title>
+            <link>https://ria.ru/20251103/infrastruktura-2052592915.html</link>
+            <guid>https://ria.ru/20251103/infrastruktura-2052592915.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:38:14 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e6/03/15/1779343866_0:320:3072:2048_650x0_80_0_0_09a3ca58a33322ed5e96cdb8baa0d21f.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Володин рассказал о законах, принятых Госдумой для борьбы с мошенничеством</title>
+            <link>https://ria.ru/20251103/zakony-2052592700.html</link>
+            <guid>https://ria.ru/20251103/zakony-2052592700.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:34:46 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/08/0e/2035243440_0:48:1072:651_650x0_80_0_0_57ac8030636a0c3b7563445c2cf232dc.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Украинский военнопленный рассказал о плачевной ситуации для ВСУ в Купянске</title>
+            <link>https://ria.ru/20251103/kupyansk-2052592612.html</link>
+            <guid>https://ria.ru/20251103/kupyansk-2052592612.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:33:52 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e7/08/03/1887914955_0:81:3073:1810_650x0_80_0_0_a43242c0088ec8c862718b63032ba335.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Москвичам пообещали октябрьскую погоду в понедельник</title>
+            <link>https://ria.ru/20251103/pogoda-2052592443.html</link>
+            <guid>https://ria.ru/20251103/pogoda-2052592443.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:29:12 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e4/0c/10/1589497058_0:0:3014:1696_650x0_80_0_0_08df93251bf91a52feeef5ec3cfd7ec2.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Боевики ВСУ сдаются в плен подразделениям России в районе Купянска</title>
+            <link>https://ria.ru/20251103/kupryansk-2052592346.html</link>
+            <guid>https://ria.ru/20251103/kupryansk-2052592346.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:27:43 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Названы лауреаты премии президента за укрепление единства российской нации</title>
+            <link>https://ria.ru/20251103/premiya-2052592249.html</link>
+            <guid>https://ria.ru/20251103/premiya-2052592249.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:26:34 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e4/06/1c/1573592271_0:320:3072:2048_650x0_80_0_0_11f74ea23d1ee09b6f25ff1624c75faa.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>ВСУ нанесли 27 артиллерийских ударов по Херсонской области за сутки</title>
+            <link>https://ria.ru/20251103/vsu-2052592121.html</link>
+            <guid>https://ria.ru/20251103/vsu-2052592121.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:24:18 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e8/0b/0e/1983827906_0:320:3072:2048_650x0_80_0_0_bd95ff2090a21e13e98e4b3700cd5ce8.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Синоптик рассказал о заморозках в Москве</title>
+            <link>https://ria.ru/20251103/moskva-2052591921.html</link>
+            <guid>https://ria.ru/20251103/moskva-2052591921.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:21:45 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/156006/32/1560063220_0:93:3314:1957_650x0_80_0_0_c42d8c3331d91faec3ee9ac466fff7ac.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Очередь из автомобилей, ожидающих выезда из Белоруссии, выросла в шесть раз</title>
+            <link>https://ria.ru/20251103/belorussiya-2052591631.html</link>
+            <guid>https://ria.ru/20251103/belorussiya-2052591631.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:17:04 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/09/0c/2041368078_0:89:3324:1959_650x0_80_0_0_48f2687910f78b074c04dac0399f40f0.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>В Индии автобус столкнулся с грузовиком, погибли не менее 20 человек</title>
+            <link>https://ria.ru/20251103/indija-2052591237.html</link>
+            <guid>https://ria.ru/20251103/indija-2052591237.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:15:09 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В Забайкалье возбудили уголовное дело после гибели четырех человек в ДТП</title>
+            <link>https://ria.ru/20251103/zabajkale-2052591023.html</link>
+            <guid>https://ria.ru/20251103/zabajkale-2052591023.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:12:02 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e8/07/0f/1959850829_0:345:3028:2048_650x0_80_0_0_d85b783ddb80eec416072b83fee54bc8.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>СМИ узнали, какие страны выступают против передачи Киеву российских активов</title>
+            <link>https://ria.ru/20251103/aktivy-2052590844.html</link>
+            <guid>https://ria.ru/20251103/aktivy-2052590844.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:08:41 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Во Франции сделали заявление о Калининграде</title>
+            <link>https://ria.ru/20251103/nato-2052590445.html</link>
+            <guid>https://ria.ru/20251103/nato-2052590445.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:04:17 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e8/02/1c/1929961303_0:283:3005:1973_650x0_80_0_0_9604304f55cd89d5b3491d67e35dcd05.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Мишустин провел неформальную встречу с премьером Госсовета КНР в Ханчжоу</title>
+            <link>https://ria.ru/20251103/mishustin-2052590259.html</link>
+            <guid>https://ria.ru/20251103/mishustin-2052590259.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:04:14 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0b/03/2052602642_0:0:3205:1803_650x0_80_0_0_5434141915915dd46dd81c94f4a5a27a.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Землетрясение в Афганистане частично разрушило всемирно известную мечеть</title>
+            <link>https://ria.ru/20251103/afganistan-2052590081.html</link>
+            <guid>https://ria.ru/20251103/afganistan-2052590081.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 09:00:56 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/17524/67/175246783_0:0:3000:1688_650x0_80_0_0_077039f643e5bd8e32400bdfe012e7ca.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Турецкий эксперт прокомментировал лишение лицензии платежной системы Papara</title>
+            <link>https://ria.ru/20251103/turtsiya-2052589780.html</link>
+            <guid>https://ria.ru/20251103/turtsiya-2052589780.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:55:17 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/05/1b/2019283164_0:204:2918:1845_650x0_80_0_0_c21a469353356e6461f38f43a53e31d1.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Эксперт рассказала, как ИИ помогает мошенникам</title>
+            <link>https://ria.ru/20251103/ii-2052589613.html</link>
+            <guid>https://ria.ru/20251103/ii-2052589613.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:54:12 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/03/0a/2004056311_0:146:3072:1874_650x0_80_0_0_03e560bb722f8210f05aa040fe2c8439.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>В Пензенской области отменили режим беспилотной опасности</title>
+            <link>https://ria.ru/20251103/bespilotniki-2052589276.html</link>
+            <guid>https://ria.ru/20251103/bespilotniki-2052589276.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:51:08 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/150954/30/1509543012_0:104:2000:1229_650x0_80_0_0_d8b3f4785ef72077c980dd5d0907aad2.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Эрдоган обсудит в Стамбуле возобновление переговоров по Украине</title>
+            <link>https://ria.ru/20251103/erdogan-2052588837.html</link>
+            <guid>https://ria.ru/20251103/erdogan-2052588837.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:46:58 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/07/17/2030899200_0:0:3072:1728_650x0_80_0_0_ea9c6f6ae771ed091241694f05faf5cf.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>В городе на севере Украины прогремел взрыв</title>
+            <link>https://ria.ru/20251103/ukraina-2052588660.html</link>
+            <guid>https://ria.ru/20251103/ukraina-2052588660.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:45:06 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Кнайсль высказалась о готовности Европы к нормальному диалогу в Россией</title>
+            <link>https://ria.ru/20251103/politiki-2052588498.html</link>
+            <guid>https://ria.ru/20251103/politiki-2052588498.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:43:21 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e8/0c/19/1991175038_0:131:2933:1780_650x0_80_0_0_c1a4d5932ce34751f05ce31b632833b1.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Экс-аналитик разведки объяснил, почему португальцы плохо относятся к России</title>
+            <link>https://ria.ru/20251103/portugaliya-2052588294.html</link>
+            <guid>https://ria.ru/20251103/portugaliya-2052588294.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:36:49 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Под Харьковом прогремел взрыв на площадке обслуживания БПЛА и техники ВСУ</title>
+            <link>https://ria.ru/20251103/ukraina-2052588154.html</link>
+            <guid>https://ria.ru/20251103/ukraina-2052588154.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:36:39 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Появились подробности дела криминального авторитета Васи Бандита</title>
+            <link>https://ria.ru/20251103/bandit-2052587925.html</link>
+            <guid>https://ria.ru/20251103/bandit-2052587925.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:33:33 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Зеленскому сообщили хорошие новости после решения Трампа</title>
+            <link>https://ria.ru/20251103/tramp-2052587488.html</link>
+            <guid>https://ria.ru/20251103/tramp-2052587488.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:25:41 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В Забайкалье четыре человека погибли в ДТП на федеральной трассе</title>
+            <link>https://ria.ru/20251103/dtp-2052587332.html</link>
+            <guid>https://ria.ru/20251103/dtp-2052587332.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:25:39 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>По меньшей мере 20 человек погибли при землетрясении в Афганистане</title>
+            <link>https://ria.ru/20251103/afganistan-2052587242.html</link>
+            <guid>https://ria.ru/20251103/afganistan-2052587242.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:24:12 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Постпред России в Вене объяснил, почему сорвалась сделка по Ирану</title>
+            <link>https://ria.ru/20251103/iran-2052587049.html</link>
+            <guid>https://ria.ru/20251103/iran-2052587049.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:21:39 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Россиян вновь не оказалось в списках награжденных ко Дню культуры в Японии</title>
+            <link>https://ria.ru/20251103/yaponiya-2052586702.html</link>
+            <guid>https://ria.ru/20251103/yaponiya-2052586702.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:19:14 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>В суде объяснили, почему врача Буянову допрашивали ночью</title>
+            <link>https://ria.ru/20251103/buyanova-2052586496.html</link>
+            <guid>https://ria.ru/20251103/buyanova-2052586496.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:17:06 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Российские БПЛА устроили баталии с дронами ВСУ под Часовым Яром</title>
+            <link>https://ria.ru/20251103/bpl-2052586148.html</link>
+            <guid>https://ria.ru/20251103/bpl-2052586148.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 08:06:09 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure type="video/x-flv" url="https://nfw.ria.ru/flv/file.aspx?ID=32600751&type=flv" source_name="РИА Новости"/>
+        </item>
+        <item>
+            <title>Чернышенко рассказал о сотрудничестве России и Китая в образовании</title>
+            <link>https://ria.ru/20251103/chernyshenko-2052585863.html</link>
+            <guid>https://ria.ru/20251103/chernyshenko-2052585863.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:59:22 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Россия и Китай отобрали 15 научных проектов для развития промышленности</title>
+            <link>https://ria.ru/20251103/rossija-2052585527.html</link>
+            <guid>https://ria.ru/20251103/rossija-2052585527.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:57:50 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e5/0a/0c/1754226098_0:320:3072:2048_650x0_80_0_0_a927651039fa9d60ad3fef4fd6ed9b75.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>СМИ рассказали, когда будет конкретика о вводе международных сил в Газу</title>
+            <link>https://ria.ru/20251103/turtsija-2052585307.html</link>
+            <guid>https://ria.ru/20251103/turtsija-2052585307.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:51:07 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Длина тоннеля через Берингов пролив может составить 112 километров</title>
+            <link>https://ria.ru/20251103/tonnel-2052585118.html</link>
+            <guid>https://ria.ru/20251103/tonnel-2052585118.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:46:09 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/01/1e/1996507976_0:154:3093:1894_650x0_80_0_0_6567cd69778d9c338359d0cc4f814642.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>"Окажется в ловушке". На Западе рассказали о резком изменении в зоне СВО</title>
+            <link>https://ria.ru/20251103/svo-2052584949.html</link>
+            <guid>https://ria.ru/20251103/svo-2052584949.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:42:29 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/0a/07/2046777703_0:125:3198:1924_650x0_80_0_0_88ea1dc19fd45ca4e59c1fa898f40030.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>У побережья северных Курил произошло землетрясение</title>
+            <link>https://ria.ru/20251103/zemletryasenie-2052584793.html</link>
+            <guid>https://ria.ru/20251103/zemletryasenie-2052584793.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:39:01 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e4/0c/0a/1588542481_77:0:3718:2048_650x0_80_0_0_ec892b7661569455d2c033ed57110ff5.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Стали известный подробности дела педиатра Буяновой</title>
+            <link>https://ria.ru/20251103/rossija-2052584561.html</link>
+            <guid>https://ria.ru/20251103/rossija-2052584561.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:30:29 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Вулин раскритиковал решения европейских судов по "Северным потокам"</title>
+            <link>https://ria.ru/20251103/vulin-2052584167.html</link>
+            <guid>https://ria.ru/20251103/vulin-2052584167.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:18:53 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/03/18/2006971523_0:86:3072:1814_650x0_80_0_0_c5b73aa034327cc712fbfe8876d17520.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Число погибших при землетрясении в Афганистане достигло восьми</title>
+            <link>https://ria.ru/20251103/chislo-2052584015.html</link>
+            <guid>https://ria.ru/20251103/chislo-2052584015.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:16:04 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+        </item>
+        <item>
+            <title>Силы ПВО за ночь сбили 64 украинских беспилотника</title>
+            <link>https://ria.ru/20251103/pvo-2052583915.html</link>
+            <guid>https://ria.ru/20251103/pvo-2052583915.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:15:56 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e7/02/1c/1854826138_0:293:3072:2021_650x0_80_0_0_d9184c374b74232f6520e09c930eb27a.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Пушков рассказал, что Финляндия задумала совершить у границы с Россией</title>
+            <link>https://ria.ru/20251103/finlyandiya-2052583776.html</link>
+            <guid>https://ria.ru/20251103/finlyandiya-2052583776.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:15:44 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e9/04/03/2009066031_0:72:3072:1800_650x0_80_0_0_911fff01db226c3a39648faf7aef2933.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Чернышенко назвал число число китайских студентов, обучающихся в России</title>
+            <link>https://ria.ru/20251103/kitay-2052583609.html</link>
+            <guid>https://ria.ru/20251103/kitay-2052583609.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:14:14 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e5/0c/1c/1765800199_0:0:3057:1720_650x0_80_0_0_9fc1a07bf670ee603bfcf1e506579591.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Чернышенко назвал число российских студентов, обучающихся в Китае</title>
+            <link>https://ria.ru/20251103/kitay-2052583437.html</link>
+            <guid>https://ria.ru/20251103/kitay-2052583437.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:09:38 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e5/0c/16/1764837841_0:0:3057:1720_650x0_80_0_0_52ed32c31f13b04769f299aedc9f509b.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Рэпер Obe 1 Kanobe не признал вину по делу о сбыте наркотиков</title>
+            <link>https://ria.ru/20251103/sud-2052583121.html</link>
+            <guid>https://ria.ru/20251103/sud-2052583121.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:05:55 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/07e5/09/0f/1750138064_0:320:3072:2048_650x0_80_0_0_e6572cc3a711b26e84ff18e396146470.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Португалия готова направить военных на Украину, заявил экс-аналитик</title>
+            <link>https://ria.ru/20251103/portugalija-2052582914.html</link>
+            <guid>https://ria.ru/20251103/portugalija-2052582914.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:03:40 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/155705/05/1557050555_0:131:3178:1919_650x0_80_0_0_45606b0d79af77fd26b73a880a6fa829.jpg.webp" type="image/jpeg"/>
+        </item>
+        <item>
+            <title>Россиянки стали чаще прибегать к уколам красоты, показало исследование</title>
+            <link>https://ria.ru/20251103/rossijanki-2052582719.html</link>
+            <guid>https://ria.ru/20251103/rossijanki-2052582719.html</guid>
+            <rian:priority xmlns:rian="http://rian.ru/ns">3</rian:priority>
+            <pubDate>Mon, 03 Nov 2025 07:00:53 +0300</pubDate>
+            <rian:type xmlns:rian="http://rian.ru/ns">article</rian:type>
+            <category>Лента новостей</category>
+            <enclosure url="https://cdnn21.img.ria.ru/images/98975/24/989752479_0:131:2500:1537_650x0_80_0_0_574ab1aad8348793848f9ef8be5d2173.jpg.webp" type="image/jpeg"/>
+        </item>
+    </channel>
+</rss>

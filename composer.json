@@ -1,0 +1,16 @@
+{
+  "autoload": {
+    "psr-4": {
+      "\\": "."
+    }
+  },
+  "require": {
+    "ext-pdo": "*",
+    "ext-xml": "*",
+    "ext-dom": "*",
+    "ext-mbstring": "*",
+    "ext-simplexml": "*",
+    "ext-memcache": "*",
+    "ext-memcached": "*"
+  }
+}
